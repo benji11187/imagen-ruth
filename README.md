@@ -13,5 +13,14 @@ A Python & Raylib (`pyray`) 2.5D isometric spaceflight simulation with custom GL
 - **SPACE / SHIFT / CTRL / X:** Throttle | **WASD / Arrows:** Tilt
 - **G:** Gear | **T:** SAS | **C:** Auto-Land | **V:** Auto-Pad Steer | **M:** Mute | **R:** Reset
 
-## Run
-`pip install -r requirements.txt && python3 iso_demo.py`
+## Installation & Run
+
+1. **Clone the repository:**
+   `git clone https://github.com && cd imagen-ruth`
+
+2. **Create & activate a virtual environment:**
+   - **Linux / macOS:** `python3 -m venv .venv && source .venv/bin/activate`
+   - **Windows (PowerShell):** `python -m venv .venv; .venv\Scripts\Activate.ps1`
+
+3. **Install dependencies & launch:**
+   `pip install -r requirements.txt && python3 iso_demo.py`

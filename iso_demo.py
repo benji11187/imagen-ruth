@@ -1,5 +1,6 @@
-import os
-os.environ["LIBGL_ALWAYS_SOFTWARE"] = "1"
+import os, sys
+if sys.platform.startswith("linux") and "LIBGL_ALWAYS_SOFTWARE" not in os.environ:
+    os.environ["LIBGL_ALWAYS_SOFTWARE"] = "1"
 
 import math
 import random, threading, time
